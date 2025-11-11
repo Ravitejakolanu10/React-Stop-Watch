@@ -1,0 +1,99 @@
+/* ✨ Beautiful Stopwatch Styling */
+
+.container {
+  background: rgba(255, 255, 255, 0.05);
+  padding: 40px 60px;
+  border-radius: 20px;
+  box-shadow: 0 0 30px rgba(0,0,0,0.4), inset 0 0 10px rgba(124,92,255,0.1);
+  backdrop-filter: blur(8px);
+}
+
+body {
+  margin: 0;
+  padding: 0;
+  height: 100vh;
+  font-family: 'Orbitron', 'Segoe UI', Roboto, sans-serif;
+  background: radial-gradient(circle at top, #1b1f36, #0d1020);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  color: #fff;
+}
+
+/* Main container */
+div {
+  text-align: center;
+}
+
+/* Title */
+h1 {
+  font-size: 2rem;
+  letter-spacing: 2px;
+  color: #a2b5ff;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  text-shadow: 0 0 10px rgba(162, 181, 255, 0.5);
+}
+
+/* Time display */
+span {
+  font-size: 3.5rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 0 10px #7c5cff, 0 0 20px #7c5cff, 0 0 30px #7c5cff;
+}
+
+/* Buttons container */
+button {
+  background: linear-gradient(145deg, #2e3350, #23273d);
+  border: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 600;
+  padding: 12px 28px;
+  margin: 10px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.4);
+}
+
+/* Hover effect */
+button:hover {
+  background: linear-gradient(145deg, #3d4265, #2a2f47);
+  transform: translateY(-3px);
+  box-shadow: 0 6px 16px rgba(124, 92, 255, 0.3);
+}
+
+/* Active click effect */
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 2px 6px rgba(124, 92, 255, 0.4);
+}
+
+/* Reset button specific */
+button:last-of-type {
+  background: linear-gradient(145deg, #3b3b3b, #2a2a2a);
+  color: #ffbdbd;
+}
+
+button:last-of-type:hover {
+  background: linear-gradient(145deg, #4c4c4c, #323232);
+  box-shadow: 0 6px 16px rgba(255, 100, 100, 0.3);
+}
+
+/* Responsive (for phones) */
+@media (max-width: 500px) {
+  span {
+    font-size: 2.5rem;
+  }
+
+  h1 {
+    font-size: 1.6rem;
+  }
+
+  button {
+    font-size: 0.9rem;
+    padding: 10px 22px;
+  }
+}
